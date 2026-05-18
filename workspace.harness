@@ -1,0 +1,7 @@
+workspace: aether
+
+go_build {
+    type: WASM_GC
+    src: "."
+    out: "hermes_wasm_gc.wasm"
+}
